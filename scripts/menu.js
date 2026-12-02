@@ -37,6 +37,9 @@ function createMenu() {
     const events = createLink("Events", "../events.html");
     topnav.appendChild(events);
 
+    const news = createLink("News", "../news.html");
+    topnav.appendChild(news);
+
     // Dropdown menu
     const getInvolvedDropdown = document.createElement("div");
     getInvolvedDropdown.classList.add("dropdown");
